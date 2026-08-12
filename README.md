@@ -6,6 +6,8 @@ This is my solution to the **Four Card Feature Section** challenge on Frontend M
 
 ### Screenshot
 
+![Screenshot](./images/Captura.JPG)
+
 ### Links
 
 - **Solution URL:** https://github.com/eduardoseq17/FourCardFeatureSection
